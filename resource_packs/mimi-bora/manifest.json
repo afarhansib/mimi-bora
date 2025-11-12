@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mimi Bora",
+    "description": "Shrinking Border just like Battle Royale",
+    "uuid": "13cef8f6-a195-47c8-a65c-79d545e59ac9",
+    "version": [1, 0, 14],
+    "min_engine_version": [1, 21, 120]
+  },
+  "modules": [
+    {
+      "description": "My Resource Pack",
+      "type": "resources",
+      "uuid": "3e57c3de-673d-4ea4-8ccc-edb141c1806c",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "ce40887f-ff2c-41df-ba50-f3ad28fee4e5",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "mctoolsweb": ["0.14.4"]
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format_version": "1.10.0",
+  "particle_effect": {
+    "description": {
+      "identifier": "mimi-bora:wall",
+      "basic_render_parameters": {
+        "material": "particles_blend",
+        "texture": "textures/tes1"
+      }
+    },
+    "components": {
+      "minecraft:emitter_rate_instant": {
+        "num_particles": 1
+      },
+      "minecraft:emitter_lifetime_once": {
+        "active_time": 0
+      },
+      "minecraft:particle_lifetime_expression": {
+        "expiration_expression": "v.particle_age > v.life_time"
+      },
+      "minecraft:particle_motion_parametric": {
+        "relative_position": ["v.offset.x", "v.offset.y", "v.offset.z"]
+      },
+      "minecraft:particle_appearance_billboard": {
+        "size": ["v.width", "v.height"],
+        "facing_camera_mode": "direction_z",
+        "direction": {
+          "mode": "custom",
+          "custom_direction": ["v.dir_x", "v.dir_y", "v.dir_z"]
+        },
+        "uv": {
+          "texture_width": 1,
+          "texture_height": 1,
+          "uv": [0, 0],
+          "uv_size": [1, 1]
+        }
+      },
+      "minecraft:particle_appearance_tinting": {
+        "color": [1, 1, 0.5, "math.clamp(math.min(v.particle_age * 10, (v.life_time - v.particle_age) * 10), 0, 0.5)"]
+      }
+    }
+  }
+}
